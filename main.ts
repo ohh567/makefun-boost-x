@@ -21,7 +21,20 @@ function handOverPosts(): void {
   }
   mkdirSync(targetDir, { recursive: true });
   const content = readFileSync(sourceFile, 'utf8');
+  let parsed: unknown;
+  try {
+    parsed = JSON.parse(content);
+  } catch {
+    console.error('POSTS.json is not valid JSON');
+    process.exit(1);
+  }
+  const posts = (parsed as { posts?: unknown }).posts;
+  if (!Array.isArray(posts) || posts.length === 0 || !posts.every((p) => typeof p === 'string')) {
+    console.error('POSTS.json must contain a non-empty posts array of URLs');
+    process.exit(1);
+  }
   writeFileSync(targetFile, content);
+  console.log(`Wrote ${posts.length} post URLs to ${targetFile}`);
 }
 
 handOverPosts();
