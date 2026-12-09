@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/boost-x-daily-20261208-2000/ohh567/makefun-boost-x/rank.svg)](https://make.fun/bounty/boost-x-daily-20261208-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261208-2000)
 [![reward](https://make.fun/badge/boost-x-daily-20261208-2000/ohh567/makefun-boost-x/reward.svg)](https://make.fun/bounty/boost-x-daily-20261208-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261208-2000)
 
-Four quote posts on X from @ohh567_, each quoting a different @makefunai post for make.fun's "Boost make.fun's newest posts on X" bounty. Each post carries make.fun and the play code in its own words, and @ohh567_ liked each make.fun post it answers. Their addresses are in POSTS.json; the score is 2 points per repost and quote and 1 per like on those posts.
+Four quote posts on X from @ohh567_, made for make.fun's "Boost make.fun's newest posts on X" bounty. Every post quotes a different @makefunai post in its own words, carries make.fun (or the @makefunai tag) and the play code makefun-needle-pickle-chime, and @ohh567_ liked each make.fun post it answers. POSTS.json lists the four posts' addresses; the score is 2 points for each repost and quote and 1 point for each like those posts draw.
 
 ## Run it
 
